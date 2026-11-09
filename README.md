@@ -1,7 +1,7 @@
 <div align="center">
   <img alt="dianas-hero-pic" width="600px" src="https://raw.githubusercontent.com/diliri/diliri/main/assets/hero.png" />
   
-  # Hi there 👋 I'm Diana!
+  ## Hi there 👋 I'm Diana!
 </div>
 
 ---
