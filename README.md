@@ -2,6 +2,8 @@
   <img alt="dianas-hero-pic" width="600px" src="https://raw.githubusercontent.com/diliri/diliri/main/assets/hero.png" />
   
   ## Hi there 👋 I'm Diana!
+  ###👩‍💻 About Me
+Full-Stack Developer working with Node.js, Next.js, TypeScript, JavaScript, and MongoDB. Experienced in team leadership, code reviews, API integrations, and building web applications and automation projects.
 </div>
 
 ### 🛠️ Tech Stack
@@ -62,8 +64,8 @@
 
 ### 🌐 Languages
 
-* **Ukrainian:** Native
 * **English:** Intermediate
+* **Ukrainian:** Native
 * **German:** Elementary
 
 ---
